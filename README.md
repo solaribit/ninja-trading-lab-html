@@ -56,7 +56,13 @@ Same as the WordPress plugin ? **GPLv3 or later**
 
 Feel free to fork, modify, embed, share – go wild!
 
-Made with by **solaribit** in South Africa  
+Made with by **solaribit** in South Africa
 **Ninja Trading Bot Lab** – now available as a ![wordpress plugin](https://github.com/solaribit/ninja-trading-lab) too!
 
 ---
+
+## Native Android app
+
+The Jetpack Compose port of this calculator lives in `ninja-trading-lab-android/`. That folder is structured to be the root of a separate repository named **ninja-trading-lab-android** if you want to split it out.
+
+To publish it to the new GitHub repository you created, follow the step-by-step export guide in `ninja-trading-lab-android/EXPORTING.md`.
